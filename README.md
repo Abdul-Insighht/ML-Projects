@@ -1,5 +1,9 @@
 # Machine Learning & Hyperparameter Tuning Notebooks
 
+[![Python](https://img.shields.io/badge/Python-Scikit--learn-3776AB?logo=python&logoColor=white)](https://scikit-learn.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+
+
 Collection of applied machine learning Jupyter notebooks covering data preprocessing, supervised model benchmarking, and systematic hyperparameter tuning.
 
 ## Notebooks Included
